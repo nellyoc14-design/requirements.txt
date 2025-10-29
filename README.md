@@ -1,2 +1,4 @@
 # requirements.txt
-Requirements
+pandas
+scipy
+streamlit
